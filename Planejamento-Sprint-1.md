@@ -1,5 +1,3 @@
-# Planejamento Sprint 1
-
 ## Objetivos
 
 Entender o sistema e resolver bugs, pequenas melhorias ao projeto e migrar estilo do projeto para Vuetify.
