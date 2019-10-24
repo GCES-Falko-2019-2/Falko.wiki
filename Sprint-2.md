@@ -26,10 +26,10 @@
 |PR aberto, porém existe dependência dessa issue com a issue de **Migrar botões para o Vuetify**|            Migrar navbar e sidebar para o Vuetify             |           Gabriela Moraes            |
 |--|            Enviar email de confirmação de cadastro            |          Guilherme Siqueira          |
 |--|                 Migrar dropdowns para Vuetify                 |             Lucas Macedo             |
-|--|               Migrar date pickers para Vuetify                |            Rossicler Jr.             |
+|PR aberto, esperando revisão|               Migrar date pickers para Vuetify                |            Rossicler Jr.             |
 |--| Ajustar cada bloco para deixar do tamanho da tela na Homepage |             Ramon Sales              |
 |O PR foi corrigido durante a sprint, porém novas alterações foram exigidas|                  Migrar botões para Vuetify                   | Gabriela Moraes e Guilherme Siqueira |
-|--|               Migrar input fields para Vuetify                |     Rossicler Jr. e Lucas Macedo     |
+|PR já aceito e mergado no repositório oficial do projeto|               Migrar input fields para Vuetify                |     Rossicler Jr. e Lucas Macedo     |
 
 
 
