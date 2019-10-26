@@ -24,7 +24,7 @@
 |--|       Fix security vulnerabilities due to dependencies        |           Gabriel Ziegler            |
 |--|                Configure static analysis tool                 |           Gabriel Ziegler            |
 |PR aberto, porém existe dependência dessa issue com a issue de **Migrar botões para o Vuetify**|            Migrar navbar e sidebar para o Vuetify             |           Gabriela Moraes            |
-|--|            Enviar email de confirmação de cadastro            |          Guilherme Siqueira          |
+|Após problemas tentando utilizar Devise, optou-se por não utilizar nenhuma gem, mas a issue está encaminhada, faltando apenas o envio do token para o email|            Enviar email de confirmação de cadastro            |          Guilherme Siqueira          |
 |--|                 Migrar dropdowns para Vuetify                 |             Lucas Macedo             |
 |PR aberto, esperando revisão|               Migrar date pickers para Vuetify                |            Rossicler Jr.             |
 |--| Ajustar cada bloco para deixar do tamanho da tela na Homepage |             Ramon Sales              |
