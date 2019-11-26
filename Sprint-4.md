@@ -13,6 +13,7 @@
 | [Remove unused declaration in template](https://github.com/falko-org/Falko/issues/398) | Gabriel Ziegler  |
 |     [Remove unused local component](https://github.com/falko-org/Falko/issues/399)     | Gabriel Ziegler  |
 |     [Fix minor code quality issues](https://github.com/falko-org/Falko/issues/400)     | Gabriel Ziegler  |
+|     [Refactoring api requests](https://github.com/falko-org/Falko/issues/411)          | Lucas Macêdo     |
 
 ## Sprint Review
 
@@ -25,6 +26,7 @@
 | PR aberto aguardando revisão | [PR Remove unused declaration in template](https://github.com/falko-org/Falko/pull/403) | Gabriel Ziegler  |
 | PR aberto aguardando revisão |     [PR Remove unused local component](https://github.com/falko-org/Falko/pull/401)     | Gabriel Ziegler  |
 | PR aberto aguardando revisão |   [PR Fix minor code quality issues](https://github.com/falko-org/FalkFalko/pull/402)   | Gabriel Ziegler  |
+| PR aberto aguardando revisão |   [PR Refactoring api requests](https://github.com/falko-org/Falko/pull/412)   | Lucas Macêdo  |
 
 |        Time        |
 |:------------------:|
