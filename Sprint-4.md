@@ -8,6 +8,8 @@
 | :-----------------------------------------------------------: | :----------------: |
 |            [Fix problems indicated by eslint](https://github.com/falko-org/Falko/issues/405)             |  Gabriela Moraes   |
 |            [Fix code duplication](https://github.com/falko-org/Falko-API/issues/252)             |  Gabriela Moraes   |
+|            [Make improvements on Metrics file](https://github.com/falko-org/Falko/issues/407)             |  Gabriela Moraes   |
+
 
 
 ## Sprint Review
