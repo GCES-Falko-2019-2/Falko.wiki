@@ -14,6 +14,8 @@
 |     [Remove unused local component](https://github.com/falko-org/Falko/issues/399)     | Gabriel Ziegler  |
 |     [Fix minor code quality issues](https://github.com/falko-org/Falko/issues/400)     | Gabriel Ziegler  |
 |     [Refactoring api requests](https://github.com/falko-org/Falko/issues/411)          | Lucas Macêdo     |
+| [Separate in an error handling method part of the registration method](https://github.com/falko-org/Falko/issues/413) | Guilherme Siqueira |
+| [Add exception handling to code ](https://github.com/falko-org/Falko-API/issues/254) | Guilherme Siqueira |
 
 ## Sprint Review
 
@@ -27,6 +29,9 @@
 | PR aberto aguardando revisão |     [PR Remove unused local component](https://github.com/falko-org/Falko/pull/401)     | Gabriel Ziegler  |
 | PR aberto aguardando revisão |   [PR Fix minor code quality issues](https://github.com/falko-org/FalkFalko/pull/402)   | Gabriel Ziegler  |
 | PR aberto aguardando revisão |   [PR Refactoring api requests](https://github.com/falko-org/Falko/pull/412)   | Lucas Macêdo  |
+| PR aberto aguardando revisão | [PR - Send confirmation email for registration](https://github.com/falko-org/Falko-API/pull/249) | Guilherme Siqueira |
+| PR aberto aguardando revisão | [PR - Separate in an error handling method part of the registration method](https://github.com/falko-org/Falko/pull/414) | Guilherme Siqueira |
+
 
 |        Time        |
 |:------------------:|
