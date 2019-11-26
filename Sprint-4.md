@@ -18,6 +18,8 @@
 | :--------------------------: | :-----------------------------------------------------------: | :----------------: |
 | PR aberto aguardando revisão|            [PR - Fix problems indicated by eslint](https://github.com/falko-org/Falko/pull/406)             |  Gabriela Moraes   |
 | PR aberto aguardando revisão|            [PR - Fix code duplication](https://github.com/falko-org/Falko-API/pull/253)             |  Gabriela Moraes   |
+| PR aberto aguardando revisão |            [PR - Improvements made on Metrics file](https://github.com/falko-org/Falko/pull/408)             |  Gabriela Moraes   |
+
 
 
 
