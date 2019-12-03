@@ -11,7 +11,7 @@
 ## Sprint 2
 ||Commits
 --|--
-<img src="https://avatars1.githubusercontent.com/u/18370133?s=400&v=4" width="50" height="50"><br> Gabriel Ziegler|X
+<img src="https://avatars1.githubusercontent.com/u/18370133?s=400&v=4" width="50" height="50"><br> Gabriel Ziegler|2
 <img src="https://avatars2.githubusercontent.com/u/30664415?s=400&v=4" width="50" height="50"><br> Gabriela Moraes| 5
 <img src="https://avatars2.githubusercontent.com/u/30664415?s=400&v=4" width="50" height="50">   <img src="https://avatars1.githubusercontent.com/u/30915713?s=400&v=4" width="50" height="50"><br> Gabriela Moraes e Guilherme Siqueira|  1
 <img src="https://avatars1.githubusercontent.com/u/30915713?s=400&v=4" width="50" height="50"><br> Guilherme Siqueira| 3
