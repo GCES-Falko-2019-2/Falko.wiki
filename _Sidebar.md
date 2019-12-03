@@ -6,7 +6,7 @@
 - [:clipboard: Sprint 3](https://github.com/GCES-Falko-2019-2/Falko/wiki/Sprint-3)
 - [:clipboard: Sprint 4](https://github.com/GCES-Falko-2019-2/Falko/wiki/Sprint-4)
 
-#### Projeto
+#### Disciplina
 - [:book: Post-Mortem](https://github.com/GCES-Falko-2019-2/Falko/wiki/Post-Mortem)
 
 #### Dados do projeto
