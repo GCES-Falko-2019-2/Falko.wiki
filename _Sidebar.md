@@ -7,8 +7,7 @@
 - [:clipboard: Sprint 4](https://github.com/GCES-Falko-2019-2/Falko/wiki/Sprint-4)
 
 #### Projeto
-- [:book: Decisões]()
-- [:book: Dificuldades]()
+- [:book: Post-Mortem]()
 
 #### Dados do projeto
 - [:bar_chart: Commits](https://github.com/GCES-Falko-2019-2/Falko/wiki/Commits)
