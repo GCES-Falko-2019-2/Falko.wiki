@@ -33,15 +33,3 @@
 | PR aberto aguardando revisão |         Remover declarações de código não utilizadas          |  Gabriel Ziegler   |
 | PR aberto aguardando revisão |           Remover imports de módulos não utilizados           |  Gabriel Ziegler   |
 | PR aberto aguardando revisão |           Remover declarações duplicadas no código            |  Gabriel Ziegler   |
-
-
-
-
-|        Time        |
-|:------------------:|
-|  Gabriel Ziegler   |
-|  Gabriela Moraes   |
-| Guilherme Siqueira |
-|    Lucas Macedo    |
-|    Ramon Sales     |
-|  Rossicler Junior  |
