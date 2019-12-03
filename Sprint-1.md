@@ -1,3 +1,7 @@
+## Datas
+- Início: 10/09
+- Final: 19/09
+
 ## Objetivos
 
 Entender o sistema e resolver bugs, pequenas melhorias ao projeto e migrar estilo do projeto para Vuetify.
