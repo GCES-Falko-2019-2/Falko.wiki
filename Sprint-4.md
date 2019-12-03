@@ -31,13 +31,3 @@
 | PR aberto aguardando revisão |   [PR Refactoring api requests](https://github.com/falko-org/Falko/pull/412)   | Lucas Macêdo  |
 | PR aberto aguardando revisão | [PR - Send confirmation email for registration](https://github.com/falko-org/Falko-API/pull/249) | Guilherme Siqueira |
 | PR aberto aguardando revisão | [PR - Separate in an error handling method part of the registration method](https://github.com/falko-org/Falko/pull/414) | Guilherme Siqueira |
-
-
-|        Time        |
-|:------------------:|
-|  Gabriel Ziegler   |
-|  Gabriela Moraes   |
-| Guilherme Siqueira |
-|    Lucas Macedo    |
-|    Ramon Sales     |
-|  Rossicler Junior  |
