@@ -16,4 +16,5 @@
 
 - Aprendizado/Aperfeiçoamento das tecnologias Vue e Rails;
 - Contribuir para um projeto open-source;
+- Utilizar o ambiente de desenvolvimento criado e a pipeline que cada commit passa até ser aceito para o ramo principal;
 - Identificar e aplicar práticas de clean code e S.O.L.I.D em projetos open-source.
