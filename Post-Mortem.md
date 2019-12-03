@@ -2,6 +2,7 @@
 - Equipe se adaptou rapidamente ao projeto e ao fluxo de trabalho adotado.
 - Equipe se adaptou rapidamente às tecnologias.
 - Equipe foi atrás de novas melhorias para o projeto mesmo que os mantenedores tenham estado ausentes em alguns momentos.
+- Equipe se manteve constante em termos de contribuições ao longo das sprints
 
 # Pontos Fracos / Dificuldades
 - A desorganização das issues no repositório principal dificultou o planejamento das sprints, pois muitas já haviam sido feitas e estavam abertas;
