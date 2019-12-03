@@ -1,3 +1,7 @@
+## Datas
+- Início: 03/10
+- Final: 15/10
+
 ## Objetivos
 
 <p align="justify">Continuar a migração do front-end para o Vuetify e realizar algumas melhorias no back-end.</p>
