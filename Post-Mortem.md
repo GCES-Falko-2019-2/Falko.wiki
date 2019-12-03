@@ -1,4 +1,6 @@
 # Pontos Fortes
+- Equipe se adaptou rapidamente ao projeto e ao fluxo de trabalho adotado.
+- Equipe se adaptou rapidamente às tecnologias.
 
 # Pontos Fracos / Dificuldades
 - A organização em relação às issues no repositório principal dificultou o planejamento das sprints pois muitas já haviam sido feitas e estavam abertas;
