@@ -29,11 +29,11 @@
 |           Situação           |                             Issue                             |     Designados     |
 | :--------------------------: | :-----------------------------------------------------------: | :----------------: |
 | PR aberto aguardando revisão |            [PR - Migrar navbar e sidebar para o Vuetify](https://github.com/falko-org/Falko/pull/387)             |  Gabriela Moraes   |
-|              --              |            [PR - Enviar email de confirmação de cadastro](https://github.com/falko-org/Falko-API/pull/249)            | Guilherme Siqueira |
+|              PR aberto aguardando revisão              |            [PR - Enviar email de confirmação de cadastro](https://github.com/falko-org/Falko-API/pull/249)            | Guilherme Siqueira |
 |              Em andamento              |                 Migrar dropdowns para Vuetify                 |    Lucas Macedo    |
 |              PR aberto aguardando revisão              |               [PR - Migrar date pickers para Vuetify](https://github.com/falko-org/Falko/pull/388)                |   Rossicler Jr.    |
 |              --              | Ajustar cada bloco para deixar do tamanho da tela na Homepage |    Ramon Sales     |
-|              --              |                  [PR - Migrar botões para Vuetify](https://github.com/falko-org/Falko/pull/379)                   | Guilherme Siqueira |
+|              PR corrigido e aguardando revisão             |                  [PR - Migrar botões para Vuetify](https://github.com/falko-org/Falko/pull/379)                   | Guilherme Siqueira |
 | PR aberto aguardando revisão |             [PR - Migrar cartões de issue para Vuetify](https://github.com/falko-org/Falko/pull/395)              |  Gabriela Moraes   |
 |              PR aberto aguardando revisão              |  [PR - Tratar questão do carregamento na tela inicial de projetos](https://github.com/falko-org/Falko/pull/397)   |   Rossicler Jr.    |
 | PR aberto aguardando revisão |         PR - Remover declarações de código não utilizadas          |  Gabriel Ziegler   |
