@@ -7,7 +7,14 @@
 Entender o sistema e resolver bugs, pequenas melhorias ao projeto e migrar estilo do projeto para Vuetify.
 
 ## Decisões
-<p align="justify">Por ser a primeira sprint, uma série de fatores foram considerados: equipe pouco entrosada, curva de aprendizado em relação as tecnologias utilizadas (Vue e Rails), o fluxo de trabalho adotado pelo projeto ainda estava sendo incorporado pela equipe. Na tentativa de sanar esses problemas foi adotado o pareamento. </p>
+<p align="justify">Por ser a primeira sprint, uma série de fatores foram considerados: </p>
+
+- Equipe pouco entrosada;
+- Curva de aprendizado em relação as tecnologias utilizadas (Vue e Rails);
+- Possíveis problemas com os ambientes;
+- O fluxo de trabalho adotado pelo projeto e o software ainda estavam sendo compreendidos pela equipe. 
+
+<p align="justify">Na tentativa de sanar/reduzir esses problemas foi adotado o pareamento. </p>
 
 <p align="justify">Em relação as issues, foram escolhidas issues recomendadas pelos mantenedores ou que estavam marcadas como <b>doable e easy-to-solve</b>. </p>
 
