@@ -30,14 +30,3 @@
 |                                                                             --                                                                              | Ajustar cada bloco para deixar do tamanho da tela na Homepage |             Ramon Sales              |
 |                                         O PR foi corrigido durante a sprint, porém novas alterações foram exigidas                                          |                  Migrar botões para Vuetify                   | Gabriela Moraes e Guilherme Siqueira |
 |                                                  PR já aceito e mergado no repositório oficial do projeto                                                   |               Migrar input fields para Vuetify                |     Rossicler Jr. e Lucas Macedo     |
-
-
-
-|        Time        |
-|:------------------:|
-|  Gabriel Ziegler   |
-|  Gabriela Moraes   |
-| Guilherme Siqueira |
-|    Lucas Macedo    |
-|    Ramon Sales     |
-|  Rossicler Junior  |
