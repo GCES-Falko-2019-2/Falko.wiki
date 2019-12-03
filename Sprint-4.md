@@ -1,3 +1,7 @@
+## Datas
+- Início: 31/10
+- Final: 26/11
+
 ## Objetivos
 
 <p align="justify">Realizar issues aplicando os princípios SOLID e de Clean Code visando melhorar a qualidade de código.</p>
