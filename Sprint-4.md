@@ -2,6 +2,8 @@
 
 <p align="justify">Realizar issues aplicando os princípios SOLID e de Clean Code visando melhorar a qualidade de código.</p>
 
+## Decisões
+
 ## Planejamento
 
 |                                         Issue                                          |    Designados    |
