@@ -1,3 +1,13 @@
 # Pontos Fortes
+
 # Pontos Fracos / Dificuldades
+- A organização em relação às issues no repositório principal dificultou o planejamento das sprints pois muitas já haviam sido feitas e estavam abertas;
+- Demora na análise de Pull Requests;
+- Poucos feedbacks;
+- As issues não compreendiam a demanda de evolução requisitada, assim muitas tiveram que ser criadas.
+
 # Aprendizado
+
+- Aprendizado/Aperfeiçoamento das tecnologias Vue e Rails;
+- Contribuir para um projeto open-source;
+- Identificar e aplicar práticas de clean code e S.O.L.I.D em projetos open-source.
