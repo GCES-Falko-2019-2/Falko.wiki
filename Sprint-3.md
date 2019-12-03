@@ -1,3 +1,7 @@
+## Datas
+- Início: 17/10
+- Final: 29/10
+
 ## Objetivos
 <p align="justify">Resolver dívidas técnicas de sprints passadas, começar refatorações de algumas telas e subir qualidade de código de NORMAL para GOOD.</p>
 
