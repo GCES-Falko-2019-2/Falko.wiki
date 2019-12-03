@@ -6,7 +6,7 @@
 <p align="justify">Resolver dívidas técnicas de sprints passadas, começar refatorações de algumas telas e subir qualidade de código de NORMAL para GOOD.</p>
 
 ## Decisões
-
+<p align="justify">Correções foram requisitadas em alguns PRs abertos, logo essas issues foram consideradas como dívidas e estão presentes no escopo dessa sprint. A issue do back end da sprint passada não foi concluída pois sua complexidade foi subestimada, assim ela também foi colocada no escopo da presente sprint para finalização. A equipe selecionou novas issues de baixa complexidade do front end ao escopo.</p>
 
 ## Planejamento
 
