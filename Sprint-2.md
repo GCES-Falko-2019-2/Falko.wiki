@@ -7,7 +7,7 @@
 <p align="justify">Continuar a migração do front-end para o Vuetify e realizar algumas melhorias no back-end.</p>
 
 ## Decisões
-<p align="justify"></p>
+<p align="justify"> Essa sprint teve um escopo maior em consequência de dívidas técnicas herdadas devido à issues muito extensas, porém, como estava faltando pouco para concluí-las, a equipe optou por pegar novas issues com menor complexidade focadas na continuação da migração dos componentes para o Vuetify, além disso, foi decidido realizar uma issue no backend, já que a sprint passada foi concentrada no front end. </p>
 
 ## Planejamento
 
