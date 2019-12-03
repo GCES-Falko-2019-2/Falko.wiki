@@ -7,6 +7,7 @@
 <p align="justify">Realizar issues aplicando os princípios SOLID e de Clean Code visando melhorar a qualidade de código.</p>
 
 ## Decisões
+<p align="justify">Para essa sprint não houve nenhum dívida técnica acumulada. Então a equipe pode se concentrar em novas issues voltadas para as práticas de clean code e S.O.L.I.D</p>
 
 ## Planejamento
 
