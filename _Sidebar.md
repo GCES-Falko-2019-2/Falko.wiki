@@ -11,4 +11,4 @@
 - [:book: Dificuldades]()
 
 #### Dados do projeto
-- [:bar_chart: Commits]()
+- [:bar_chart: Commits](https://github.com/GCES-Falko-2019-2/Falko/wiki/Commits)
