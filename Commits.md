@@ -30,7 +30,7 @@
 ## Sprint 4
 ||Commits
 --|--
-<img src="https://avatars1.githubusercontent.com/u/18370133?s=400&v=4" width="50" height="50"><br> Gabriel Ziegler|X
+<img src="https://avatars1.githubusercontent.com/u/18370133?s=400&v=4" width="50" height="50"><br> Gabriel Ziegler|4
 <img src="https://avatars2.githubusercontent.com/u/30664415?s=400&v=4" width="50" height="50"><br> Gabriela Moraes|5
 <img src="https://avatars1.githubusercontent.com/u/30915713?s=400&v=4" width="50" height="50"><br> Guilherme Siqueira|3
 <img src="https://avatars2.githubusercontent.com/u/19879482?s=400&v=4" width="50" height="50"><br> Lucas Pereira |X
