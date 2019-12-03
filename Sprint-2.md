@@ -2,6 +2,8 @@
 
 <p align="justify">Continuar a migração do front-end para o Vuetify e realizar algumas melhorias no back-end.</p>
 
+## Decisões
+<p align="justify"></p>
 
 ## Planejamento
 
