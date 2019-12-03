@@ -6,7 +6,7 @@
 | <img src="https://avatars1.githubusercontent.com/u/18370133?s=400&v=4" width="50" height="50"><br> Gabriel Ziegler                                                                                                                       | 3       |
 | <img src="https://avatars2.githubusercontent.com/u/30664415?s=400&v=4" width="50" height="50">   <img src="https://avatars1.githubusercontent.com/u/30915713?s=400&v=4" width="50" height="50"><br> Gabriela Moraes e Guilherme Siqueira | 2       |
 | <img src="https://avatars1.githubusercontent.com/u/30915713?s=400&v=4" width="50" height="50"><br> Guilherme Siqueira                                                                                                                    | 2       |
-| <img src="https://avatars2.githubusercontent.com/u/19879482?s=400&v=4" width="50" height="50">   <img src="https://avatars1.githubusercontent.com/u/29635581?s=400&v=4" width="50" height="50"> <br> Lucas Pereira e Rossicler Júnior    | X       |
+| <img src="https://avatars2.githubusercontent.com/u/19879482?s=400&v=4" width="50" height="50">   <img src="https://avatars1.githubusercontent.com/u/29635581?s=400&v=4" width="50" height="50"> <br> Lucas Pereira e Rossicler Júnior    | 13       |
 
 ## Sprint 2
 |                                                                                                                                                                                                                                          | Commits |
