@@ -15,7 +15,7 @@
 | <img src="https://avatars2.githubusercontent.com/u/30664415?s=400&v=4" width="50" height="50"><br> Gabriela Moraes                                                                                                                       | 5       |
 | <img src="https://avatars2.githubusercontent.com/u/30664415?s=400&v=4" width="50" height="50">   <img src="https://avatars1.githubusercontent.com/u/30915713?s=400&v=4" width="50" height="50"><br> Gabriela Moraes e Guilherme Siqueira | 1       |
 | <img src="https://avatars1.githubusercontent.com/u/30915713?s=400&v=4" width="50" height="50"><br> Guilherme Siqueira                                                                                                                    | 3       |
-| <img src="https://avatars2.githubusercontent.com/u/19879482?s=400&v=4" width="50" height="50"><br> Lucas Pereira                                                                                                                         | X       |
+| <img src="https://avatars2.githubusercontent.com/u/19879482?s=400&v=4" width="50" height="50"><br> Lucas Pereira                                                                                                                         | 0       |
 | <img src="https://avatars1.githubusercontent.com/u/29635581?s=400&v=4" width="50" height="50"> <br> Rossicler Júnior                                                                                                                     | X       |
 | <img src="https://avatars2.githubusercontent.com/u/19879482?s=400&v=4" width="50" height="50">   <img src="https://avatars1.githubusercontent.com/u/29635581?s=400&v=4" width="50" height="50"> <br> Lucas Pereira e Rossicler Júnior    | 9     |
 
